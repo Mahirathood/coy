@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#FFE4E9"/>
+  <circle cx="200" cy="180" r="60" fill="#FF4B6E" opacity="0.3"/>
+  <circle cx="200" cy="180" r="40" fill="#FF4B6E" opacity="0.5"/>
+  <ellipse cx="200" cy="380" rx="120" ry="100" fill="#FF4B6E" opacity="0.2"/>
+  <text x="200" y="460" font-family="system-ui" font-size="16" fill="#FF4B6E" text-anchor="middle" opacity="0.6">No Image</text>
+</svg>
